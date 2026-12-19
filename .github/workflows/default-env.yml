@@ -1,4 +1,4 @@
-name: Default Environment variables
+name: Deploymebt of Environment variables
 
 on: push 
 jobs: 
